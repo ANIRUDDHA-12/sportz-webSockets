@@ -14,7 +14,7 @@ export const httpArcjet= arcjetKey?
     key:arcjetKey,
         rules:[
             shield({mode:arcJetMode}),
-            detectBot({mode:arcJetMode,allow:['CATEGORY:SEARCH_ENGINE','CATEGORY:PREVIEW']}),
+            // detectBot({mode:arcJetMode,allow:['CATEGORY:SEARCH_ENGINE','CATEGORY:PREVIEW']}),
             slidingWindow({mode:arcJetMode,interval:'10s',max:50})
 
         ]
@@ -26,7 +26,7 @@ export const wsArcjet = arcjetKey?
         key:arcjetKey,
         rules:[
             shield({mode:arcJetMode}),
-            detectBot({mode:arcJetMode,allow:['CATEGORY:SEARCH_ENGINE','CATEGORY:PREVIEW']}),
+            // detectBot({mode:arcJetMode,allow:['CATEGORY:SEARCH_ENGINE','CATEGORY:PREVIEW']}),
             slidingWindow({mode:arcJetMode,interval:'2s',max:5})
 
         ]
